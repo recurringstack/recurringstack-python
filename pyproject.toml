@@ -27,7 +27,7 @@ generator = [
 [project.urls]
 Homepage = "https://recurringstack.com"
 Documentation = "https://recurringstack.com/docs/api"
-Repository = "https://github.com/YOUR-ACCOUNT/recurringstack-python"
+Repository = "https://github.com/recurringstack/recurringstack-python"
 
 [tool.setuptools.packages.find]
 where = ["src"]

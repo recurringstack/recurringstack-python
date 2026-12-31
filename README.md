@@ -11,23 +11,18 @@ Official Python client for the [RecurringStack API](https://recurringstack.com).
 
 ## Installation
 
-Once published on PyPI:
+Using pip:
 
 ```bash
 python -m pip install recurringstack
 ```
 
-Until then, install from GitHub:
+or if you prefer, install from GitHub:
 
 ```bash
 python -m pip install git+https://github.com/recurringstack/recurringstack-python.git
 ```
 
-Or from a local checkout:
-
-```bash
-python -m pip install .
-```
 
 ## Quick Start
 
@@ -49,7 +44,7 @@ except ApiException as error:
     print("RecurringStack request failed:", error.get_exception_message())
 ```
 
-Replace placeholders with your own credentials. Never commit real credentials to source control; for production use, load them from a secure configuration source.
+Replace placeholders with your own credentials. We recommend loading your credentials from from a secure configuration source.
 
 ## Customer Account Examples
 
