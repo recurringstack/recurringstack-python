@@ -1,4 +1,4 @@
-![Alt text](images/recurring_stack_logo-whitebg.png?raw=true "Title")
+![RecurringStack Logo](images/recurring_stack_logo-whitebg.png?raw=true "RecurringStack")
 
 # RecurringStack Python Client
 
