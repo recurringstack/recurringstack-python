@@ -1,4 +1,4 @@
-![RecurringStack Logo](images/recurring_stack_logo-whitebg.png?raw=true "RecurringStack")
+![RecurringStack Logo](https://raw.githubusercontent.com/recurringstack/recurringstack-python/main/images/recurring_stack_logo-whitebg.png)
 
 # RecurringStack Python Client
 
